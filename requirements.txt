@@ -1,0 +1,8 @@
+gymnasium==0.29.1
+stable-baselines3==2.3.2
+torch
+pygame==2.5.2
+matplotlib
+pandas
+tqdm
+rich
